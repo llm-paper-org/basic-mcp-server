@@ -1,0 +1,25 @@
+{
+  "name": "basic-mcp-server",
+  "version": "1.0.0",
+  "description": "Voici le service MCP basique pour l'article.",
+  "main": "client-1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llm-paper-org/basic-mcp-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/llm-paper-org/basic-mcp-server/issues"
+  },
+  "homepage": "https://github.com/llm-paper-org/basic-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "zod": "^3.25.76"
+  }
+}
