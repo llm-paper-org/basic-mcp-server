@@ -1,4 +1,4 @@
-# Serveur Basique MCP  
+# Serveur MCP basique utiilisant STDIO
 
 Voici le service MCP basique pour l'article.
 
